@@ -166,7 +166,7 @@ catalogs:
   default:
     '@types/node':
       specifier: ^26.6.5
-      version: 26.6.5
+      version: 26.6.11
     '@types/react':
       specifier: 19.3.0
       version: 19.3.0
@@ -189,10 +189,10 @@ importers:
     dependencies:
       '@clack/prompts':
         specifier: ^1.8.1
-        version: 1.8.1
+        version: 1.9.0
       cac:
         specifier: ^7.1.0
-        version: 7.1.0
+        version: 7.1.1
       ky:
         specifier: 2.2.0
         version: 2.2.0
@@ -223,13 +223,13 @@ importers:
         version: 4.0.0-beta.4(@electric-sql/pglite@0.5.11)(@types/pg@8.20.0)(payload@4.0.0-beta.4(graphql@16.11.0)(supports-color@7.2.0)(typescript@7.0.2))(pg@8.20.0)(supports-color@7.2.0)
       '@payloadcms/next':
         specifier: 4.0.0-beta.4
-        version: 4.0.0-beta.4(@types/react@19.3.0)(graphql@16.11.0)(monaco-editor@0.52.2)(next@16.4.3(@playwright/test@1.64.1)(@types/node@26.6.5)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.77.4))(payload@4.0.0-beta.4(graphql@16.11.0)(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@7.0.2)
+        version: 4.0.0-beta.4(@types/react@19.3.0)(graphql@16.11.0)(monaco-editor@0.52.2)(next@16.4.3(@playwright/test@1.64.1)(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.77.4))(payload@4.0.0-beta.4(graphql@16.11.0)(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@7.0.2)
       '@payloadcms/plugin-cloud-storage':
         specifier: 4.0.0-beta.4
         version: 4.0.0-beta.4(@types/react@19.3.0)(monaco-editor@0.52.2)(payload@4.0.0-beta.4(graphql@16.11.0)(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@7.0.2)
       '@payloadcms/transformer-sharp':
         specifier: 4.0.0-beta.4
-        version: 4.0.0-beta.4(@types/node@26.6.5)(payload@4.0.0-beta.4(graphql@16.11.0)(supports-color@7.2.0)(typescript@7.0.2))
+        version: 4.0.0-beta.4(@types/node@26.6.11)(payload@4.0.0-beta.4(graphql@16.11.0)(supports-color@7.2.0)(typescript@7.0.2))
       '@payloadcms/translations':
         specifier: 4.0.0-beta.4
         version: 4.0.0-beta.4
@@ -256,7 +256,7 @@ importers:
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/node':
         specifier: 'catalog:'
-        version: 26.6.5
+        version: 26.6.11
       '@types/react':
         specifier: 'catalog:'
         version: 19.3.0
@@ -280,7 +280,7 @@ importers:
         version: 11.3.0(socks@2.8.9)(supports-color@7.2.0)
       next:
         specifier: 16.4.3
-        version: 16.4.3(@playwright/test@1.64.1)(@types/node@26.6.5)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.77.4)
+        version: 16.4.3(@playwright/test@1.64.1)(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.77.4)
       oxfmt:
         specifier: ^0.74.0
         version: 0.74.0
@@ -304,7 +304,7 @@ importers:
         version: 1.6.4
       sharp:
         specifier: 0.35.5
-        version: 0.35.5(@types/node@26.6.5)
+        version: 0.35.5(@types/node@26.6.11)
       tsdown:
         specifier: ^0.23.1
         version: 0.23.1(oxc-resolver@11.23.0)(tsx@4.23.15)(typescript@7.0.2)
@@ -316,13 +316,13 @@ importers:
         version: 7.0.2
       vitest:
         specifier: ^5.0.4
-        version: 5.0.5(@types/node@26.6.5)(@vitest/coverage-v8@5.0.5)(happy-dom@21.0.4)(vite@7.2.4(@types/node@26.6.5)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3))
+        version: 5.0.5(@types/node@26.6.11)(@vitest/coverage-v8@5.0.5)(happy-dom@21.0.4)(vite@7.2.4(@types/node@26.6.11)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3))
 
   docs:
     devDependencies:
       mint:
         specifier: 4.2.1109
-        version: 4.2.1109(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.5)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(supports-color@7.2.0)(typescript@7.0.2)
+        version: 4.2.1109(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.11)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(supports-color@7.2.0)(typescript@7.0.2)
 
 packages:
 
@@ -432,12 +432,12 @@ packages:
   '@canvas/image-data@1.1.0':
     resolution: {integrity: sha512-QdObRRjRbcXGmM1tmJ+MrHcaz1MftF2+W7YI+MsphnsCrmtyfS0d5qJbk0MeSbUeyM/jCb0hmnkXPsy026L7dA==}
 
-  '@clack/core@1.5.1':
-    resolution: {integrity: sha512-iHTrHA8MtVuLl2TfZySmcKv1qO2PoyC9Z7pfSDozEuV5vtY3/wcOPKJXlqJ5Oq2Cx5DDGQGAMVx6HZfRRoVEbQ==}
+  '@clack/core@1.6.0':
+    resolution: {integrity: sha512-4GZynIB2IIe431odxesswvWTCP6orvqd6e2b07b3VFWBQRqUqIHc/EPIZwFoKS692QBp+ooPuXKaJV8g4kXuYA==}
     engines: {node: '>= 20.12.0'}
 
-  '@clack/prompts@1.8.1':
-    resolution: {integrity: sha512-dlT1m5e/0yUL0kRNcQn7yGLVThkgbB0Ga/1AmfDDC/8ik6AIiSf2QLQO2zPYvefsHP0aFgxO93cVLCCfDp7kzQ==}
+  '@clack/prompts@1.9.0':
+    resolution: {integrity: sha512-tEj8X2No2A1c9NDnZECxiiJ8TP3vmFlN9tLlLeSaMqVW4tUmVG2R4qpv/eP4zymWxnymYLkLcIYVV0VcWj3RCQ==}
     engines: {node: '>= 20.12.0'}
 
   '@date-fns/tz@1.2.0':
@@ -2826,8 +2826,8 @@ packages:
   '@types/nlcst@2.0.3':
     resolution: {integrity: sha512-vSYNSDe6Ix3q+6Z7ri9lyWqgGhJTmzRjZRqyq15N0Z/1/UnVsno9G/N40NBijoYx2seFDIl0+B2mgAb9mezUCA==}
 
-  '@types/node@26.6.5':
-    resolution: {integrity: sha512-uMzsv9stDdofIZBx4UGh4Z9ZgXnGC9seRDscilBcTHAeOFk67MZg/k9bWVfO+bk4qZmG+l52hRnLwUiH2LnJTg==}
+  '@types/node@26.6.11':
+    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
 
   '@types/parse-json@4.0.2':
     resolution: {integrity: sha512-dISoDXWWQwUquiKsyZ4Ng+HX2KsPL7LyHKHQwgGFEA3IaKac4Obd+h2a/a6waisAoepJlBcx9paWqjA8/HVjCw==}
@@ -3406,8 +3406,8 @@ packages:
     resolution: {integrity: sha512-/Nf7TyzTx6S3yRJObOAV7956r8cr2+Oj8AC5dt8wSP3BQAoeX58NoHyCU8P8zGkNXStjTSi6fzO6F0pBdcYbEg==}
     engines: {node: '>= 0.8'}
 
-  cac@7.1.0:
-    resolution: {integrity: sha512-LMDU/U2yA4IPIY8KT0NsNPWEYZvAMkbgyspxJ6btJaYV+WMDOHAZCmB0lsTObiHaRS1V/ztKAl7+TSkTqXyeoA==}
+  cac@7.1.1:
+    resolution: {integrity: sha512-8zc+h51HxpodKsA7L4PpBNd+9qlrfuUcyUDE5a793BJfN4NZgwk7v9NmrY3ptZ+Sk0+ToigxSzkb47AsEgyizw==}
     engines: {node: '>=20.19.0'}
 
   cacheable-lookup@7.0.0:
@@ -6501,6 +6501,10 @@ packages:
   sisteransi@1.0.5:
     resolution: {integrity: sha512-bLGGlR1QxBcynn2d5YmDX4MGjlZvy2MRBDRNHLJ8VI6l6+9FUiyTFNJ0IveOSP0bcXgVDPRcfGqA0pjaqUpfVg==}
 
+  sisteransi@2.0.0:
+    resolution: {integrity: sha512-2WCqLdt12eN6ehLI50S2/ZxoowXU3DD1KVPRyVP0WEsFahrGZZmCdq1K59qjJljMRIDTwx1D9YaRK+hDneBUMg==}
+    engines: {node: '>=20'}
+
   slice-ansi@5.0.0:
     resolution: {integrity: sha512-FC+lgizVPfie0kkhqUScwRu1O/lF6NOgJmlCgK+/LYxDCTk8sGelYaHDhFcDN+Sn3Cv+3VSa4Byeo+IMCzpMgQ==}
     engines: {node: '>=12'}
@@ -7482,17 +7486,18 @@ snapshots:
 
   '@canvas/image-data@1.1.0': {}
 
-  '@clack/core@1.5.1':
+  '@clack/core@1.6.0':
     dependencies:
-      fast-wrap-ansi: 0.2.2
-      sisteransi: 1.0.5
-
-  '@clack/prompts@1.8.1':
-    dependencies:
-      '@clack/core': 1.5.1
       fast-string-width: 3.0.2
       fast-wrap-ansi: 0.2.2
-      sisteransi: 1.0.5
+      sisteransi: 2.0.0
+
+  '@clack/prompts@1.9.0':
+    dependencies:
+      '@clack/core': 1.6.0
+      fast-string-width: 3.0.2
+      fast-wrap-ansi: 0.2.2
+      sisteransi: 2.0.0
 
   '@date-fns/tz@1.2.0': {}
 
@@ -8229,128 +8234,128 @@ snapshots:
 
   '@inquirer/ansi@1.0.2': {}
 
-  '@inquirer/checkbox@4.3.2(@types/node@26.6.5)':
+  '@inquirer/checkbox@4.3.2(@types/node@26.6.11)':
     dependencies:
       '@inquirer/ansi': 1.0.2
-      '@inquirer/core': 10.3.2(@types/node@26.6.5)
+      '@inquirer/core': 10.3.2(@types/node@26.6.11)
       '@inquirer/figures': 1.0.15
-      '@inquirer/type': 3.0.10(@types/node@26.6.5)
+      '@inquirer/type': 3.0.10(@types/node@26.6.11)
       yoctocolors-cjs: 2.1.3
     optionalDependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
 
-  '@inquirer/confirm@5.1.21(@types/node@26.6.5)':
+  '@inquirer/confirm@5.1.21(@types/node@26.6.11)':
     dependencies:
-      '@inquirer/core': 10.3.2(@types/node@26.6.5)
-      '@inquirer/type': 3.0.10(@types/node@26.6.5)
+      '@inquirer/core': 10.3.2(@types/node@26.6.11)
+      '@inquirer/type': 3.0.10(@types/node@26.6.11)
     optionalDependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
 
-  '@inquirer/core@10.3.2(@types/node@26.6.5)':
+  '@inquirer/core@10.3.2(@types/node@26.6.11)':
     dependencies:
       '@inquirer/ansi': 1.0.2
       '@inquirer/figures': 1.0.15
-      '@inquirer/type': 3.0.10(@types/node@26.6.5)
+      '@inquirer/type': 3.0.10(@types/node@26.6.11)
       cli-width: 4.1.0
       mute-stream: 2.0.0
       signal-exit: 4.1.0
       wrap-ansi: 6.2.0
       yoctocolors-cjs: 2.1.3
     optionalDependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
 
-  '@inquirer/editor@4.2.23(@types/node@26.6.5)':
+  '@inquirer/editor@4.2.23(@types/node@26.6.11)':
     dependencies:
-      '@inquirer/core': 10.3.2(@types/node@26.6.5)
-      '@inquirer/external-editor': 1.0.3(@types/node@26.6.5)
-      '@inquirer/type': 3.0.10(@types/node@26.6.5)
+      '@inquirer/core': 10.3.2(@types/node@26.6.11)
+      '@inquirer/external-editor': 1.0.3(@types/node@26.6.11)
+      '@inquirer/type': 3.0.10(@types/node@26.6.11)
     optionalDependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
 
-  '@inquirer/expand@4.0.23(@types/node@26.6.5)':
+  '@inquirer/expand@4.0.23(@types/node@26.6.11)':
     dependencies:
-      '@inquirer/core': 10.3.2(@types/node@26.6.5)
-      '@inquirer/type': 3.0.10(@types/node@26.6.5)
+      '@inquirer/core': 10.3.2(@types/node@26.6.11)
+      '@inquirer/type': 3.0.10(@types/node@26.6.11)
       yoctocolors-cjs: 2.1.3
     optionalDependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
 
-  '@inquirer/external-editor@1.0.3(@types/node@26.6.5)':
+  '@inquirer/external-editor@1.0.3(@types/node@26.6.11)':
     dependencies:
       chardet: 2.2.0
       iconv-lite: 0.7.3
     optionalDependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
 
   '@inquirer/figures@1.0.15': {}
 
-  '@inquirer/input@4.3.1(@types/node@26.6.5)':
+  '@inquirer/input@4.3.1(@types/node@26.6.11)':
     dependencies:
-      '@inquirer/core': 10.3.2(@types/node@26.6.5)
-      '@inquirer/type': 3.0.10(@types/node@26.6.5)
+      '@inquirer/core': 10.3.2(@types/node@26.6.11)
+      '@inquirer/type': 3.0.10(@types/node@26.6.11)
     optionalDependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
 
-  '@inquirer/number@3.0.23(@types/node@26.6.5)':
+  '@inquirer/number@3.0.23(@types/node@26.6.11)':
     dependencies:
-      '@inquirer/core': 10.3.2(@types/node@26.6.5)
-      '@inquirer/type': 3.0.10(@types/node@26.6.5)
+      '@inquirer/core': 10.3.2(@types/node@26.6.11)
+      '@inquirer/type': 3.0.10(@types/node@26.6.11)
     optionalDependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
 
-  '@inquirer/password@4.0.23(@types/node@26.6.5)':
-    dependencies:
-      '@inquirer/ansi': 1.0.2
-      '@inquirer/core': 10.3.2(@types/node@26.6.5)
-      '@inquirer/type': 3.0.10(@types/node@26.6.5)
-    optionalDependencies:
-      '@types/node': 26.6.5
-
-  '@inquirer/prompts@7.9.0(@types/node@26.6.5)':
-    dependencies:
-      '@inquirer/checkbox': 4.3.2(@types/node@26.6.5)
-      '@inquirer/confirm': 5.1.21(@types/node@26.6.5)
-      '@inquirer/editor': 4.2.23(@types/node@26.6.5)
-      '@inquirer/expand': 4.0.23(@types/node@26.6.5)
-      '@inquirer/input': 4.3.1(@types/node@26.6.5)
-      '@inquirer/number': 3.0.23(@types/node@26.6.5)
-      '@inquirer/password': 4.0.23(@types/node@26.6.5)
-      '@inquirer/rawlist': 4.1.11(@types/node@26.6.5)
-      '@inquirer/search': 3.2.2(@types/node@26.6.5)
-      '@inquirer/select': 4.4.2(@types/node@26.6.5)
-    optionalDependencies:
-      '@types/node': 26.6.5
-
-  '@inquirer/rawlist@4.1.11(@types/node@26.6.5)':
-    dependencies:
-      '@inquirer/core': 10.3.2(@types/node@26.6.5)
-      '@inquirer/type': 3.0.10(@types/node@26.6.5)
-      yoctocolors-cjs: 2.1.3
-    optionalDependencies:
-      '@types/node': 26.6.5
-
-  '@inquirer/search@3.2.2(@types/node@26.6.5)':
-    dependencies:
-      '@inquirer/core': 10.3.2(@types/node@26.6.5)
-      '@inquirer/figures': 1.0.15
-      '@inquirer/type': 3.0.10(@types/node@26.6.5)
-      yoctocolors-cjs: 2.1.3
-    optionalDependencies:
-      '@types/node': 26.6.5
-
-  '@inquirer/select@4.4.2(@types/node@26.6.5)':
+  '@inquirer/password@4.0.23(@types/node@26.6.11)':
     dependencies:
       '@inquirer/ansi': 1.0.2
-      '@inquirer/core': 10.3.2(@types/node@26.6.5)
-      '@inquirer/figures': 1.0.15
-      '@inquirer/type': 3.0.10(@types/node@26.6.5)
+      '@inquirer/core': 10.3.2(@types/node@26.6.11)
+      '@inquirer/type': 3.0.10(@types/node@26.6.11)
+    optionalDependencies:
+      '@types/node': 26.6.11
+
+  '@inquirer/prompts@7.9.0(@types/node@26.6.11)':
+    dependencies:
+      '@inquirer/checkbox': 4.3.2(@types/node@26.6.11)
+      '@inquirer/confirm': 5.1.21(@types/node@26.6.11)
+      '@inquirer/editor': 4.2.23(@types/node@26.6.11)
+      '@inquirer/expand': 4.0.23(@types/node@26.6.11)
+      '@inquirer/input': 4.3.1(@types/node@26.6.11)
+      '@inquirer/number': 3.0.23(@types/node@26.6.11)
+      '@inquirer/password': 4.0.23(@types/node@26.6.11)
+      '@inquirer/rawlist': 4.1.11(@types/node@26.6.11)
+      '@inquirer/search': 3.2.2(@types/node@26.6.11)
+      '@inquirer/select': 4.4.2(@types/node@26.6.11)
+    optionalDependencies:
+      '@types/node': 26.6.11
+
+  '@inquirer/rawlist@4.1.11(@types/node@26.6.11)':
+    dependencies:
+      '@inquirer/core': 10.3.2(@types/node@26.6.11)
+      '@inquirer/type': 3.0.10(@types/node@26.6.11)
       yoctocolors-cjs: 2.1.3
     optionalDependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
 
-  '@inquirer/type@3.0.10(@types/node@26.6.5)':
+  '@inquirer/search@3.2.2(@types/node@26.6.11)':
+    dependencies:
+      '@inquirer/core': 10.3.2(@types/node@26.6.11)
+      '@inquirer/figures': 1.0.15
+      '@inquirer/type': 3.0.10(@types/node@26.6.11)
+      yoctocolors-cjs: 2.1.3
     optionalDependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
+
+  '@inquirer/select@4.4.2(@types/node@26.6.11)':
+    dependencies:
+      '@inquirer/ansi': 1.0.2
+      '@inquirer/core': 10.3.2(@types/node@26.6.11)
+      '@inquirer/figures': 1.0.15
+      '@inquirer/type': 3.0.10(@types/node@26.6.11)
+      yoctocolors-cjs: 2.1.3
+    optionalDependencies:
+      '@types/node': 26.6.11
+
+  '@inquirer/type@3.0.10(@types/node@26.6.11)':
+    optionalDependencies:
+      '@types/node': 26.6.11
 
   '@isaacs/fs-minipass@4.0.1':
     dependencies:
@@ -8480,15 +8485,15 @@ snapshots:
       '@types/react': 19.3.0
       react: 19.2.3
 
-  '@mintlify/cli@4.0.1712(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.5)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(supports-color@7.2.0)(typescript@7.0.2)':
+  '@mintlify/cli@4.0.1712(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.11)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(supports-color@7.2.0)(typescript@7.0.2)':
     dependencies:
-      '@inquirer/prompts': 7.9.0(@types/node@26.6.5)
+      '@inquirer/prompts': 7.9.0(@types/node@26.6.11)
       '@mintlify/common': 1.0.1295(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)
-      '@mintlify/link-rot': 3.0.1520(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.5)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)
+      '@mintlify/link-rot': 3.0.1520(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.11)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)
       '@mintlify/models': 0.0.378(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       '@mintlify/og': 0.0.94(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(react-dom@19.3.1(react@19.2.3))(supports-color@7.2.0)(typescript@7.0.2)
-      '@mintlify/prebuild': 1.0.1460(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.5)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)
-      '@mintlify/previewing': 4.0.1538(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.5)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(supports-color@7.2.0)(typescript@7.0.2)
+      '@mintlify/prebuild': 1.0.1460(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.11)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)
+      '@mintlify/previewing': 4.0.1538(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.11)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(supports-color@7.2.0)(typescript@7.0.2)
       '@mintlify/validation': 0.1.940(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)
       adm-zip: 0.6.0
       chalk: 5.2.0
@@ -8496,7 +8501,7 @@ snapshots:
       detect-port: 1.5.1(supports-color@7.2.0)
       fs-extra: 11.2.0
       ink: 6.3.0(@types/react@19.3.0)(react@19.2.3)
-      inquirer: 12.3.0(@types/node@26.6.5)
+      inquirer: 12.3.0(@types/node@26.6.11)
       js-yaml: 4.3.1
       mdast-util-mdx-jsx: 3.2.0(supports-color@7.2.0)
       open: 8.4.2
@@ -8597,12 +8602,12 @@ snapshots:
       - ts-node
       - typescript
 
-  '@mintlify/link-rot@3.0.1520(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.5)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)':
+  '@mintlify/link-rot@3.0.1520(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.11)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)':
     dependencies:
       '@mintlify/common': 1.0.1295(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)
       '@mintlify/models': 0.0.378(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
-      '@mintlify/prebuild': 1.0.1460(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.5)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)
-      '@mintlify/previewing': 4.0.1538(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.5)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(supports-color@7.2.0)(typescript@7.0.2)
+      '@mintlify/prebuild': 1.0.1460(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.11)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)
+      '@mintlify/previewing': 4.0.1538(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.11)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(supports-color@7.2.0)(typescript@7.0.2)
       '@mintlify/scraping': 4.0.1168(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)
       '@mintlify/validation': 0.1.940(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)
       fs-extra: 11.1.0
@@ -8695,7 +8700,7 @@ snapshots:
       semver: 7.7.4
     optional: true
 
-  '@mintlify/prebuild@1.0.1460(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.5)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)':
+  '@mintlify/prebuild@1.0.1460(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.11)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)':
     dependencies:
       '@mintlify/common': 1.0.1295(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)
       '@mintlify/scraping': 4.0.1168(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)
@@ -8707,7 +8712,7 @@ snapshots:
       js-yaml: 4.3.1
       openapi-types: 12.1.3
       sharp: 0.33.5
-      sharp-ico: 0.1.5(@types/node@26.6.5)
+      sharp-ico: 0.1.5(@types/node@26.6.11)
       uuid: 11.1.1
     transitivePeerDependencies:
       - '@base-ui/react'
@@ -8722,10 +8727,10 @@ snapshots:
       - ts-node
       - typescript
 
-  '@mintlify/previewing@4.0.1538(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.5)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(supports-color@7.2.0)(typescript@7.0.2)':
+  '@mintlify/previewing@4.0.1538(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.11)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(supports-color@7.2.0)(typescript@7.0.2)':
     dependencies:
       '@mintlify/common': 1.0.1295(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)
-      '@mintlify/prebuild': 1.0.1460(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.5)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)
+      '@mintlify/prebuild': 1.0.1460(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.11)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)
       '@mintlify/validation': 0.1.940(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(react-dom@19.3.1(react@19.2.3))(react@19.2.3)(supports-color@7.2.0)(typescript@7.0.2)
       adm-zip: 0.6.0
       better-opn: 3.0.2
@@ -9217,7 +9222,7 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  '@payloadcms/next@4.0.0-beta.4(@types/react@19.3.0)(graphql@16.11.0)(monaco-editor@0.52.2)(next@16.4.3(@playwright/test@1.64.1)(@types/node@26.6.5)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.77.4))(payload@4.0.0-beta.4(graphql@16.11.0)(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@7.0.2)':
+  '@payloadcms/next@4.0.0-beta.4(@types/react@19.3.0)(graphql@16.11.0)(monaco-editor@0.52.2)(next@16.4.3(@playwright/test@1.64.1)(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.77.4))(payload@4.0.0-beta.4(graphql@16.11.0)(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@7.0.2)':
     dependencies:
       '@dnd-kit/core': 6.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@dnd-kit/modifiers': 9.0.0(@dnd-kit/core@6.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
@@ -9231,7 +9236,7 @@ snapshots:
       graphql: 16.11.0
       graphql-http: 1.22.4(graphql@16.11.0)
       graphql-playground-html: 1.6.30
-      next: 16.4.3(@playwright/test@1.64.1)(@types/node@26.6.5)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.77.4)
+      next: 16.4.3(@playwright/test@1.64.1)(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.77.4)
       path-to-regexp: 6.3.0
       payload: 4.0.0-beta.4(graphql@16.11.0)(supports-color@7.2.0)(typescript@7.0.2)
       qs-esm: 8.0.1
@@ -9261,10 +9266,10 @@ snapshots:
       - supports-color
       - typescript
 
-  '@payloadcms/transformer-sharp@4.0.0-beta.4(@types/node@26.6.5)(payload@4.0.0-beta.4(graphql@16.11.0)(supports-color@7.2.0)(typescript@7.0.2))':
+  '@payloadcms/transformer-sharp@4.0.0-beta.4(@types/node@26.6.11)(payload@4.0.0-beta.4(graphql@16.11.0)(supports-color@7.2.0)(typescript@7.0.2))':
     dependencies:
       payload: 4.0.0-beta.4(graphql@16.11.0)(supports-color@7.2.0)(typescript@7.0.2)
-      sharp: 0.35.4(@types/node@26.6.5)
+      sharp: 0.35.4(@types/node@26.6.11)
     transitivePeerDependencies:
       - '@types/node'
 
@@ -9481,7 +9486,7 @@ snapshots:
       oxlint: 1.89.0
       payload: 4.0.0-beta.4(graphql@16.11.0)(supports-color@7.2.0)(typescript@7.0.2)
       tsdown: 0.23.1(oxc-resolver@11.23.0)(tsx@4.23.15)(typescript@7.0.2)
-      vitest: 5.0.5(@types/node@26.6.5)(@vitest/coverage-v8@5.0.5)(happy-dom@21.0.4)(vite@7.2.4(@types/node@26.6.5)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3))
+      vitest: 5.0.5(@types/node@26.6.11)(@vitest/coverage-v8@5.0.5)(happy-dom@21.0.4)(vite@7.2.4(@types/node@26.6.11)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3))
 
   '@shikijs/core@3.23.0':
     dependencies:
@@ -9745,7 +9750,7 @@ snapshots:
 
   '@types/busboy@1.5.4':
     dependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
 
   '@types/chai@5.2.3':
     dependencies:
@@ -9754,7 +9759,7 @@ snapshots:
 
   '@types/cors@2.8.19':
     dependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
 
   '@types/debug@4.1.13':
     dependencies:
@@ -9764,7 +9769,7 @@ snapshots:
 
   '@types/es-aggregate-error@1.0.6':
     dependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
 
   '@types/estree-jsx@1.0.5':
     dependencies:
@@ -9798,7 +9803,7 @@ snapshots:
     dependencies:
       '@types/unist': 3.0.3
 
-  '@types/node@26.6.5':
+  '@types/node@26.6.11':
     dependencies:
       undici-types: 8.9.0
 
@@ -9806,7 +9811,7 @@ snapshots:
 
   '@types/pg@8.20.0':
     dependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
       pg-protocol: 1.15.0
       pg-types: 2.2.0
 
@@ -9838,11 +9843,11 @@ snapshots:
 
   '@types/ws@8.18.1':
     dependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
 
   '@types/yauzl@2.10.3':
     dependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
     optional: true
 
   '@typescript/typescript-aix-ppc64@7.0.2':
@@ -9924,7 +9929,7 @@ snapshots:
       obug: 3.0.0
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 5.0.5(@types/node@26.6.5)(@vitest/coverage-v8@5.0.5)(happy-dom@21.0.4)(vite@7.2.4(@types/node@26.6.5)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3))
+      vitest: 5.0.5(@types/node@26.6.11)(@vitest/coverage-v8@5.0.5)(happy-dom@21.0.4)(vite@7.2.4(@types/node@26.6.11)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3))
 
   '@vitest/istanbul-lib-coverage@1.0.2': {}
 
@@ -9932,14 +9937,14 @@ snapshots:
     dependencies:
       '@vitest/istanbul-lib-coverage': 1.0.2
 
-  '@vitest/mocker@5.0.5(vite@7.2.4(@types/node@26.6.5)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3))':
+  '@vitest/mocker@5.0.5(vite@7.2.4(@types/node@26.6.11)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.0.5
       estree-walker: 3.0.3
       magic-string: 1.4.3
     optionalDependencies:
-      vite: 7.2.4(@types/node@26.6.5)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3)
+      vite: 7.2.4(@types/node@26.6.11)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3)
 
   '@vitest/spy@5.0.5': {}
 
@@ -10256,7 +10261,7 @@ snapshots:
 
   buffer-image-size@0.6.4:
     dependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
 
   buffer@5.7.1:
     dependencies:
@@ -10270,7 +10275,7 @@ snapshots:
 
   bytes@3.1.2: {}
 
-  cac@7.1.0: {}
+  cac@7.1.1: {}
 
   cacheable-lookup@7.0.0: {}
 
@@ -10735,7 +10740,7 @@ snapshots:
   engine.io@6.6.9(supports-color@7.2.0):
     dependencies:
       '@types/cors': 2.8.19
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
       '@types/ws': 8.18.1
       accepts: 1.3.8
       base64id: 2.0.0
@@ -11453,7 +11458,7 @@ snapshots:
 
   happy-dom@21.0.4:
     dependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
       '@types/whatwg-mimetype': 3.0.2
       '@types/ws': 8.18.1
       buffer-image-size: 0.6.4
@@ -11810,12 +11815,12 @@ snapshots:
 
   inline-style-parser@0.2.7: {}
 
-  inquirer@12.3.0(@types/node@26.6.5):
+  inquirer@12.3.0(@types/node@26.6.11):
     dependencies:
-      '@inquirer/core': 10.3.2(@types/node@26.6.5)
-      '@inquirer/prompts': 7.9.0(@types/node@26.6.5)
-      '@inquirer/type': 3.0.10(@types/node@26.6.5)
-      '@types/node': 26.6.5
+      '@inquirer/core': 10.3.2(@types/node@26.6.11)
+      '@inquirer/prompts': 7.9.0(@types/node@26.6.11)
+      '@inquirer/type': 3.0.10(@types/node@26.6.11)
+      '@types/node': 26.6.11
       ansi-escapes: 4.3.2
       mute-stream: 2.0.0
       run-async: 3.0.0
@@ -12760,9 +12765,9 @@ snapshots:
     dependencies:
       minipass: 7.1.3
 
-  mint@4.2.1109(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.5)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(supports-color@7.2.0)(typescript@7.0.2):
+  mint@4.2.1109(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.11)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(supports-color@7.2.0)(typescript@7.0.2):
     dependencies:
-      '@mintlify/cli': 4.0.1712(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.5)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(supports-color@7.2.0)(typescript@7.0.2)
+      '@mintlify/cli': 4.0.1712(@base-ui/react@1.7.0(@date-fns/tz@1.2.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.2.3))(react@19.2.3))(@types/node@26.6.11)(@types/react@19.3.0)(debug@4.4.3(supports-color@7.2.0))(puppeteer@24.3.1(supports-color@7.2.0)(typescript@7.0.2))(react-dom@19.3.1(react@19.2.3))(supports-color@7.2.0)(typescript@7.0.2)
     transitivePeerDependencies:
       - '@base-ui/react'
       - '@types/node'
@@ -12925,7 +12930,7 @@ snapshots:
       - supports-color
       - unified
 
-  next@16.4.3(@playwright/test@1.64.1)(@types/node@26.6.5)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.77.4):
+  next@16.4.3(@playwright/test@1.64.1)(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.77.4):
     dependencies:
       '@next/env': 16.4.3
       '@swc/helpers': 0.5.23
@@ -12946,7 +12951,7 @@ snapshots:
       '@next/swc-win32-x64-msvc': 16.4.3
       '@playwright/test': 1.64.1
       sass: 1.77.4
-      sharp: 0.35.5(@types/node@26.6.5)
+      sharp: 0.35.5(@types/node@26.6.11)
     transitivePeerDependencies:
       - '@babel/core'
       - '@types/node'
@@ -14158,11 +14163,11 @@ snapshots:
 
   setprototypeof@1.2.0: {}
 
-  sharp-ico@0.1.5(@types/node@26.6.5):
+  sharp-ico@0.1.5(@types/node@26.6.11):
     dependencies:
       decode-ico: 0.4.1
       ico-endec: 0.1.6
-      sharp: 0.35.5(@types/node@26.6.5)
+      sharp: 0.35.5(@types/node@26.6.11)
     transitivePeerDependencies:
       - '@types/node'
 
@@ -14192,7 +14197,7 @@ snapshots:
       '@img/sharp-win32-ia32': 0.33.5
       '@img/sharp-win32-x64': 0.33.5
 
-  sharp@0.35.4(@types/node@26.6.5):
+  sharp@0.35.4(@types/node@26.6.11):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -14223,9 +14228,9 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.4
       '@img/sharp-win32-ia32': 0.35.4
       '@img/sharp-win32-x64': 0.35.4
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
 
-  sharp@0.35.5(@types/node@26.6.5):
+  sharp@0.35.5(@types/node@26.6.11):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -14256,7 +14261,7 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.5
       '@img/sharp-win32-ia32': 0.35.5
       '@img/sharp-win32-x64': 0.35.5
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
 
   shebang-command@2.0.0:
     dependencies:
@@ -14326,6 +14331,8 @@ snapshots:
   simple-wcswidth@1.1.2: {}
 
   sisteransi@1.0.5: {}
+
+  sisteransi@2.0.0: {}
 
   slice-ansi@5.0.0:
     dependencies:
@@ -14730,7 +14737,7 @@ snapshots:
 
   tsdown@0.23.1(oxc-resolver@11.23.0)(tsx@4.23.15)(typescript@7.0.2):
     dependencies:
-      cac: 7.1.0
+      cac: 7.1.1
       defu: 6.1.7
       empathic: 2.1.0
       hookable: 6.1.2
@@ -15040,7 +15047,7 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.3
 
-  vite@7.2.4(@types/node@26.6.5)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3):
+  vite@7.2.4(@types/node@26.6.11)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
@@ -15049,17 +15056,17 @@ snapshots:
       rollup: 4.53.3
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
       fsevents: 2.3.3
       jiti: 1.21.7
       sass: 1.77.4
       tsx: 4.23.15
       yaml: 2.8.3
 
-  vitest@5.0.5(@types/node@26.6.5)(@vitest/coverage-v8@5.0.5)(happy-dom@21.0.4)(vite@7.2.4(@types/node@26.6.5)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3)):
+  vitest@5.0.5(@types/node@26.6.11)(@vitest/coverage-v8@5.0.5)(happy-dom@21.0.4)(vite@7.2.4(@types/node@26.6.11)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.0.5(vite@7.2.4(@types/node@26.6.5)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3))
+      '@vitest/mocker': 5.0.5(vite@7.2.4(@types/node@26.6.11)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -15070,10 +15077,10 @@ snapshots:
       tinybench: 6.2.2
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 7.2.4(@types/node@26.6.5)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3)
+      vite: 7.2.4(@types/node@26.6.11)(jiti@1.21.7)(sass@1.77.4)(tsx@4.23.15)(yaml@2.8.3)
       why-is-node-running: 3.2.1
     optionalDependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
       '@vitest/coverage-v8': 5.0.5(vitest@5.0.5)
       happy-dom: 21.0.4
     transitivePeerDependencies:
