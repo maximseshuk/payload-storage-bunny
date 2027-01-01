@@ -247,7 +247,7 @@ It also checks every `collections.<slug>`, even with `enabled: false`.
 | `storage.s3: { region }`                             | `storage.region` and `storage.s3: true`                                            |
 | `stream.tus.checkAccess(req, body)`                  | `stream.tus.access({ req, data, defaultAccess })`                                  |
 | `telemetry.endpoint`                                 | `telemetry.url`                                                                    |
-| `i18n`                                               | Payload's `i18n.translations`, see [step 12](#12-move-tus-labels-to-payloads-i18n) |
+| `i18n`                                               | Payload's `i18n.translations`, see [step 12](#12-move-tus-labels-to-payload’s-i18n) |
 
 Check these details too:
 
@@ -370,7 +370,7 @@ If your `access` function let in users without collection `create` or `update` a
 
 ### 10. Files at the zone root
 
-This step only applies if you upgrade from v3.1.0 or earlier. v3.1.1 and later already read these files under the collection prefix. If you have not moved them yet, follow [v3.1.0 to v3.1.1](#v310-to-v311) first.
+This step only applies if you upgrade from v3.1.0 or earlier. v3.1.1 and later already read these files under the collection prefix. If you have not moved them yet, follow [v3.1.0 to v3.1.1](#v3-1-0-to-v3-1-1) first.
 
 ### 11. Stream cleanup schedule
 
